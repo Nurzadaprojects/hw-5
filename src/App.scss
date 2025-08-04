@@ -1,0 +1,27 @@
+.title {
+  color: deeppink;
+}
+
+.card {
+  padding: 50px;
+  border: 1px solid lightgray;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 240px;
+  background-color: hotpink;
+
+}
+
+.card-img {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 20px;
+
+}
+
+.button {
+  color: black;
+  background-color: yellowgreen;
+}
